@@ -1,0 +1,21 @@
+{
+  "name": "Nims Dental Clinic - Best Dental Clinic in Pokhara",
+  "short_name": "Nims Dental",
+  "description": "Professional dental care in Pokhara. RCT, Dental Implants, Crowns, Bridges, Orthodontics. Open 6AM-10PM. Call 9765651020.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color":="#ffffff",
+  "theme_color": "#023e8a",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
